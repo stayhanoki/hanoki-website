@@ -7,9 +7,9 @@ export default function FloatingContact() {
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
-      {/* Zalo Button */}
+      {/* Instagram Button */}
       <a
-        href="https://ig.me/hanoki.stay"
+        href="https://ig.me/m/hanoki.stay"
         target="_blank"
         rel="noopener noreferrer"
         className={`flex items-center gap-2.5 px-4 py-3 bg-[#C58B36] text-white text-sm font-medium rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer whitespace-nowrap ${open ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"}`}
